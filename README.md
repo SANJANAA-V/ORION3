@@ -85,7 +85,7 @@ Payments, accounts and mule campaigns are simulated; message text is real (scam 
 
 ### C. Serving speed
 
-FastAPI endpoint, 300 HTTP requests on a Kaggle notebook (local network, models only, payment statistics supplied in the request): **p50 11.4 ms, p95 13.3 ms, p99 14.5 ms** (measured before the final message-model update; re-run `bench_api.py` to refresh). A real deployment would also need time to look up those statistics.
+FastAPI endpoint, 300 HTTP requests on a 2-core GitHub Codespace (local HTTP round trip including scoring, payment statistics supplied in the request): p50 20.4 ms, p95 33.9 ms, p99 47.8 ms, max 62.5 ms; under 200 ms for 100% of requests. A real deployment would also need time to look up those statistics.
 
 ## What is real and what is simulated
 
